@@ -28,12 +28,12 @@ It runs only in development builds by default, and you can turn it on in
 ### iOS
 
 <p float="left" align="center">
-  <img src="https://raw.githubusercontent.com/satoshi-vn/react-native-traffic-inspector/HEAD/.github/images/ios-list.png" alt="List of calls, light theme" width="240" />
-  <img src="https://raw.githubusercontent.com/satoshi-vn/react-native-traffic-inspector/HEAD/.github/images/ios-details.png" alt="Response details, light theme" width="240" />
+  <img src=".github/images/ios-list.png" alt="List of calls, light theme" width="240" />
+  <img src=".github/images/ios-details.png" alt="Response details, light theme" width="240" />
 </p>
 <p float="left" align="center">
-  <img src="https://raw.githubusercontent.com/satoshi-vn/react-native-traffic-inspector/HEAD/.github/images/ios-list-dark.png" alt="List of calls, dark theme" width="240" />
-  <img src="https://raw.githubusercontent.com/satoshi-vn/react-native-traffic-inspector/HEAD/.github/images/ios-details-dark.png" alt="Response details, dark theme" width="240" />
+  <img src=".github/images/ios-list-dark.png" alt="List of calls, dark theme" width="240" />
+  <img src=".github/images/ios-details-dark.png" alt="Response details, dark theme" width="240" />
 </p>
 
 The screenshots use made-up data. Status colours: 2xx green, 3xx orange, 4xx,
