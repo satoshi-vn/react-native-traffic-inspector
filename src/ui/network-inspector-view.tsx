@@ -58,11 +58,14 @@ export const NetworkInspectorView = ({ onClose }: { onClose: () => void }) => {
 
   return (
     <View style={[styles.root, { backgroundColor: theme.appBar }]}>
-      <StatusBar
-        backgroundColor={theme.appBar}
-        barStyle={"light-content"}
-        translucent={false}
-      />
+      {/*
+       * iOS only. On Android the first `StatusBar` to mount always calls
+       * `setTranslucent`, whatever its props. That replaces the window's insets
+       * listener and leaves the host app's screens shifted down after closing.
+       */}
+      {Platform.OS === 'ios' ? (
+        <StatusBar barStyle={"light-content"} />
+      ) : null}
       {/* Paints the top inset in the app bar colour, the way Material does. */}
       <SafeAreaView style={{ backgroundColor: theme.appBar }} />
       <SafeAreaView
@@ -87,7 +90,6 @@ export const NetworkInspectorView = ({ onClose }: { onClose: () => void }) => {
 const styles = StyleSheet.create({
   root: {
     flex: 1,
-    paddingTop: Platform.OS === 'android' ? StatusBar.currentHeight ?? 0 : 0,
   },
   safeArea: {
     flex: 1,

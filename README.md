@@ -43,15 +43,24 @@ The screenshots use made-up data. Status colours: 2xx green, 3xx orange, 4xx,
 
 ### Install
 
+The package is **not on npm yet**. Install it from its Git tag instead. The
+package builds itself during the install, so your machine needs access to GitHub
+and npm, and install scripts must be allowed.
+
+With Yarn 1:
+
 ```sh
-yarn add react-native-traffic-inspector
+yarn add "git+https://github.com/satoshi-vn/react-native-traffic-inspector.git#v1.0.0"
 ```
 
-or
+With npm 12, which blocks Git packages unless you allow them:
 
 ```sh
-npm install react-native-traffic-inspector
+npm install --allow-git=all "git+https://github.com/satoshi-vn/react-native-traffic-inspector.git#v1.0.0"
 ```
+
+Use the full `git+https://` address. With the `github:` shorthand, Yarn 1 skips
+the build and the package does not work.
 
 You also need `react-native-svg`. If it is new to your app, install its pods and
 rebuild the app. The inspector has no native code of its own.

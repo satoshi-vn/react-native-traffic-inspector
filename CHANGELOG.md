@@ -4,7 +4,9 @@ Notable changes to this project are listed here.
 
 ## Unreleased
 
-Planned for 1.0.0, the first release:
+## 1.0.0 - 2026-11-30
+
+The first release, available from the `v1.0.0` Git tag. It is not on npm yet.
 
 ### Added
 
@@ -18,8 +20,7 @@ Planned for 1.0.0, the first release:
   are installed
 - Light and dark themes
 - Opt-in support for release builds
-- Compiled JavaScript and type definitions, published as
-  `react-native-traffic-inspector`
+- Compiled JavaScript and type definitions, built during the install
 - `addHttpCall` for recording calls from other clients
 - Documentation, license and third-party notices
 
@@ -30,3 +31,13 @@ Planned for 1.0.0, the first release:
 - Files created for sharing are deleted automatically
 - Image previews load only on request, since that sends a new request
 - All recorded bodies together have a size limit
+
+### Fixed
+
+- Android: closing the inspector no longer leaves the app's screens shifted down
+- Android: no extra space above the inspector's app bar
+
+### Known issues
+
+- The button returns to its starting position when the inspector closes.
+- New calls appear at the top of the list, so rows can move as you tap.
