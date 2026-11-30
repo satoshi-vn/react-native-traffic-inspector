@@ -1,4 +1,8 @@
-# react-native-traffic-inspector
+# react-native-traffic-inspector [![GitHub stars](https://img.shields.io/github/stars/satoshi-vn/react-native-traffic-inspector?label=Star%20Project&style=social)](https://github.com/satoshi-vn/react-native-traffic-inspector/stargazers)
+
+[![Version](https://img.shields.io/github/v/tag/satoshi-vn/react-native-traffic-inspector?label=version)](https://github.com/satoshi-vn/react-native-traffic-inspector/tags)
+[![Platforms](https://img.shields.io/badge/platforms-iOS%20%7C%20Android-blue)](#screenshots)
+[![License](https://img.shields.io/badge/license-MIT%20AND%20Apache--2.0-blue)](#license)
 
 An in-app HTTP inspector for React Native: see every request your app makes,
 right on the device, without a debugger or a proxy.
@@ -34,6 +38,17 @@ It runs only in development builds by default, and you can turn it on in
 <p float="left" align="center">
   <img src=".github/images/ios-list-dark.png" alt="List of calls, dark theme" width="240" />
   <img src=".github/images/ios-details-dark.png" alt="Response details, dark theme" width="240" />
+</p>
+
+### Android
+
+<p float="left" align="center">
+  <img src=".github/images/android-list.png" alt="List of calls on Android, light theme" width="240" />
+  <img src=".github/images/android-details.png" alt="Response details on Android, light theme" width="240" />
+</p>
+<p float="left" align="center">
+  <img src=".github/images/android-list-dark.png" alt="List of calls on Android, dark theme" width="240" />
+  <img src=".github/images/android-details-dark.png" alt="Response details on Android, dark theme" width="240" />
 </p>
 
 The screenshots use made-up data. Status colours: 2xx green, 3xx orange, 4xx,
