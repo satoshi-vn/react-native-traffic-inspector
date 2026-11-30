@@ -1,0 +1,4 @@
+{
+  "main": "../lib/rnn/index.js",
+  "types": "../lib/rnn/index.d.ts"
+}

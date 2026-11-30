@@ -1,0 +1,86 @@
+{
+  "name": "@satoshi-vn/rn-network-inspector",
+  "version": "1.0.0",
+  "description": "In-app HTTP inspector for React Native",
+  "keywords": [
+    "react-native",
+    "ios",
+    "android",
+    "network",
+    "http",
+    "inspector",
+    "interceptor",
+    "logger",
+    "debug",
+    "curl"
+  ],
+  "homepage": "https://github.com/satoshi-vn/rn-network-inspector#readme",
+  "bugs": {
+    "url": "https://github.com/satoshi-vn/rn-network-inspector/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/satoshi-vn/rn-network-inspector.git"
+  },
+  "license": "MIT AND Apache-2.0",
+  "author": "satoshi-vn",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "files": [
+    "lib",
+    "rnn",
+    "src",
+    "!src/**/*.spec.ts",
+    "CHANGELOG.md",
+    "THIRD_PARTY_NOTICES.md",
+    "licenses"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "jest",
+    "build": "node -e \"require('fs').rmSync('lib',{recursive:true,force:true})\" && tsc -p tsconfig.build.json",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm run typecheck && npm test"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "peerDependencies": {
+    "@react-native-clipboard/clipboard": "*",
+    "react": ">=18",
+    "react-native": ">=0.72",
+    "react-native-blob-util": "*",
+    "react-native-navigation": ">=7",
+    "react-native-share": "*",
+    "react-native-svg": ">=13"
+  },
+  "peerDependenciesMeta": {
+    "@react-native-clipboard/clipboard": {
+      "optional": true
+    },
+    "react-native-blob-util": {
+      "optional": true
+    },
+    "react-native-navigation": {
+      "optional": true
+    },
+    "react-native-share": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@babel/core": "7.29.7",
+    "@react-native/babel-preset": "0.79.3",
+    "@types/jest": "29.5.13",
+    "@types/node": "20.19.9",
+    "@types/react": "19.0.10",
+    "babel-jest": "29.7.0",
+    "jest": "29.7.0",
+    "react": "19.0.0",
+    "react-native": "0.79.3",
+    "react-native-navigation": "8.7.2",
+    "react-native-svg": "15.15.2",
+    "typescript": "5.5.4"
+  }
+}
