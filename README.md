@@ -1,4 +1,4 @@
-# rn-network-inspector
+# react-native-traffic-inspector
 
 An in-app HTTP inspector for React Native: see every request your app makes,
 right on the device, without a debugger or a proxy.
@@ -28,12 +28,12 @@ It runs only in development builds by default, and you can turn it on in
 ### iOS
 
 <p float="left" align="center">
-  <img src="https://raw.githubusercontent.com/satoshi-vn/rn-network-inspector/HEAD/.github/images/ios-list.png" alt="List of calls, light theme" width="240" />
-  <img src="https://raw.githubusercontent.com/satoshi-vn/rn-network-inspector/HEAD/.github/images/ios-details.png" alt="Response details, light theme" width="240" />
+  <img src="https://raw.githubusercontent.com/satoshi-vn/react-native-traffic-inspector/HEAD/.github/images/ios-list.png" alt="List of calls, light theme" width="240" />
+  <img src="https://raw.githubusercontent.com/satoshi-vn/react-native-traffic-inspector/HEAD/.github/images/ios-details.png" alt="Response details, light theme" width="240" />
 </p>
 <p float="left" align="center">
-  <img src="https://raw.githubusercontent.com/satoshi-vn/rn-network-inspector/HEAD/.github/images/ios-list-dark.png" alt="List of calls, dark theme" width="240" />
-  <img src="https://raw.githubusercontent.com/satoshi-vn/rn-network-inspector/HEAD/.github/images/ios-details-dark.png" alt="Response details, dark theme" width="240" />
+  <img src="https://raw.githubusercontent.com/satoshi-vn/react-native-traffic-inspector/HEAD/.github/images/ios-list-dark.png" alt="List of calls, dark theme" width="240" />
+  <img src="https://raw.githubusercontent.com/satoshi-vn/react-native-traffic-inspector/HEAD/.github/images/ios-details-dark.png" alt="Response details, dark theme" width="240" />
 </p>
 
 The screenshots use made-up data. Status colours: 2xx green, 3xx orange, 4xx,
@@ -44,17 +44,14 @@ The screenshots use made-up data. Status colours: 2xx green, 3xx orange, 4xx,
 ### Install
 
 ```sh
-yarn add @satoshi-vn/rn-network-inspector
+yarn add react-native-traffic-inspector
 ```
 
 or
 
 ```sh
-npm install @satoshi-vn/rn-network-inspector
+npm install react-native-traffic-inspector
 ```
-
-> **Note:** include the `@satoshi-vn/` scope. The npm package called
-> `rn-network-inspector`, without it, is a different project.
 
 You also need `react-native-svg`. If it is new to your app, install its pods and
 rebuild the app. The inspector has no native code of its own.
@@ -70,7 +67,7 @@ Each is loaded only if your app already has it:
 | --- | --- |
 | `@react-native-clipboard/clipboard` | Copying a cURL command |
 | `react-native-blob-util` and `react-native-share` (both) | Sharing text over 100,000 characters as a `.txt` file |
-| `react-native-navigation` | Required for the `@satoshi-vn/rn-network-inspector/rnn` entry |
+| `react-native-navigation` | Required for the `react-native-traffic-inspector/rnn` entry |
 
 Without file sharing, iOS still shares long text in full. Android shares a
 clearly marked, shortened version, because it cannot pass more than about 1 MB
@@ -79,7 +76,7 @@ between apps.
 ### Wrap your app
 
 ```tsx
-import { NetworkInspectorProvider } from '@satoshi-vn/rn-network-inspector'
+import { NetworkInspectorProvider } from 'react-native-traffic-inspector'
 
 export const App = () => (
   <NetworkInspectorProvider config={{ theme: 'dark', maxCallsCount: 500 }}>
@@ -98,19 +95,19 @@ next section.
 
 ### react-native-navigation
 
-Apps that use `react-native-navigation` import `@satoshi-vn/rn-network-inspector/rnn`
+Apps that use `react-native-navigation` import `react-native-traffic-inspector/rnn`
 instead of wrapping the root:
 
 ```tsx
 // Type only, so it is erased at build time.
-type Inspector = typeof import('@satoshi-vn/rn-network-inspector/rnn')
+type Inspector = typeof import('react-native-traffic-inspector/rnn')
 
 let inspector: Inspector | null = null
 
 // `require` inside `if (__DEV__)` keeps the code out of release bundles. An
 // `import` would not.
 if (__DEV__) {
-  inspector = require('@satoshi-vn/rn-network-inspector/rnn') as Inspector
+  inspector = require('react-native-traffic-inspector/rnn') as Inspector
   inspector.setupNetworkInspector({
     title: 'My App - Inspector',
     appName: 'my-app',
@@ -139,7 +136,7 @@ for example in a build for testers, load it normally instead of inside
 `if (__DEV__)`, and put it behind a flag:
 
 ```tsx
-import { NetworkInspectorProvider } from '@satoshi-vn/rn-network-inspector'
+import { NetworkInspectorProvider } from 'react-native-traffic-inspector'
 
 // Set this in your build configuration. Keep it off in builds for the public.
 declare const INSPECTOR_ENABLED: boolean
@@ -201,7 +198,7 @@ For traffic that does not go through `XMLHttpRequest`, such as native code or
 websockets:
 
 ```ts
-import { networkInspector } from '@satoshi-vn/rn-network-inspector'
+import { networkInspector } from 'react-native-traffic-inspector'
 
 const id = networkInspector.addHttpCall({
   client: 'MyNativeClient',

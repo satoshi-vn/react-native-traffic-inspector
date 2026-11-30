@@ -15,8 +15,8 @@ import { InspectorBubble } from '../ui/inspector-bubble'
 import { NetworkInspectorView } from '../ui/network-inspector-view'
 import { InspectorThemeProvider } from '../ui/theme'
 
-const INSPECTOR_SCREEN = 'rnNetworkInspector.Screen'
-const INSPECTOR_BUBBLE = 'rnNetworkInspector.Bubble'
+const INSPECTOR_SCREEN = 'trafficInspector.Screen'
+const INSPECTOR_BUBBLE = 'trafficInspector.Bubble'
 
 export type NetworkInspectorNavigationOptions = NetworkInspectorConfig & {
   /** Lifts the floating launcher above a bottom tab bar. Defaults to 60. */
@@ -82,7 +82,7 @@ export const showNetworkInspector = () => {
   // Without restoring it the launcher is gone for good whenever the modal fails.
   const onShowFailed = (error: unknown) => {
     networkInspector.hide()
-    console.warn('[rn-network-inspector] showModal failed', error)
+    console.warn('[react-native-traffic-inspector] showModal failed', error)
   }
 
   networkInspector.show()

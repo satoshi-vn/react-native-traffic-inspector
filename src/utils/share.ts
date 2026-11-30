@@ -62,7 +62,7 @@ const loadFileSharing = (): { blobUtil: BlobUtil; rnShare: RNShare } | null => {
 
 // The cache dir is what react-native-share's Android FileProvider exposes.
 const getSharedDir = (blobUtil: BlobUtil) =>
-  `${blobUtil.fs.dirs.CacheDir}/rn-network-inspector`
+  `${blobUtil.fs.dirs.CacheDir}/react-native-traffic-inspector`
 
 let cleanupTimer: ReturnType<typeof setTimeout> | undefined
 

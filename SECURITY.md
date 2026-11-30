@@ -3,7 +3,7 @@
 ## Reporting a vulnerability
 
 Do not report a vulnerability in a public issue. Use GitHub's
-[private report form](https://github.com/satoshi-vn/rn-network-inspector/security/advisories/new)
+[private report form](https://github.com/satoshi-vn/react-native-traffic-inspector/security/advisories/new)
 instead.
 
 Please include:

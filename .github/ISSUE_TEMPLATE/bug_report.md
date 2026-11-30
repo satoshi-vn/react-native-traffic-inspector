@@ -20,7 +20,7 @@ commands. Report vulnerabilities as described in SECURITY.md, not here.
 
 ## Environment
 
-- @satoshi-vn/rn-network-inspector version or commit:
+- react-native-traffic-inspector version or commit:
 - React Native version:
 - Platform and OS version:
 - Device, simulator or emulator:

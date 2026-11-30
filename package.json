@@ -1,5 +1,5 @@
 {
-  "name": "@satoshi-vn/rn-network-inspector",
+  "name": "react-native-traffic-inspector",
   "version": "1.0.0",
   "description": "In-app HTTP inspector for React Native",
   "keywords": [
@@ -14,13 +14,13 @@
     "debug",
     "curl"
   ],
-  "homepage": "https://github.com/satoshi-vn/rn-network-inspector#readme",
+  "homepage": "https://github.com/satoshi-vn/react-native-traffic-inspector#readme",
   "bugs": {
-    "url": "https://github.com/satoshi-vn/rn-network-inspector/issues"
+    "url": "https://github.com/satoshi-vn/react-native-traffic-inspector/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/satoshi-vn/rn-network-inspector.git"
+    "url": "git+https://github.com/satoshi-vn/react-native-traffic-inspector.git"
   },
   "license": "MIT AND Apache-2.0",
   "author": "satoshi-vn",

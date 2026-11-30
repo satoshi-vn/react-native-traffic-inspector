@@ -19,7 +19,7 @@ Planned for 1.0.0, the first release:
 - Light and dark themes
 - Opt-in support for release builds
 - Compiled JavaScript and type definitions, published as
-  `@satoshi-vn/rn-network-inspector`
+  `react-native-traffic-inspector`
 - `addHttpCall` for recording calls from other clients
 - Documentation, license and third-party notices
 

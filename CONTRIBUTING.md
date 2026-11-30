@@ -11,8 +11,8 @@ public issue.
 You need Node.js 20 or later and npm.
 
 ```sh
-git clone https://github.com/satoshi-vn/rn-network-inspector.git
-cd rn-network-inspector
+git clone https://github.com/satoshi-vn/react-native-traffic-inspector.git
+cd react-native-traffic-inspector
 npm ci
 ```
 
@@ -34,7 +34,7 @@ app a second copy of React and React Native.
 npm pack
 
 # In your app
-npm install ../rn-network-inspector/satoshi-vn-rn-network-inspector-1.0.0.tgz
+npm install ../react-native-traffic-inspector/react-native-traffic-inspector-1.0.0.tgz
 ```
 
 Use the name of the file that `npm pack` prints. After each change, pack and
@@ -73,8 +73,8 @@ except for third-party work, which keeps its own license.
 
 ## Releasing
 
-For maintainers with publish access to the `@satoshi-vn` scope on npm, with
-two-factor authentication turned on:
+For maintainers with publish access to the package on npm, with two-factor
+authentication turned on:
 
 1. Move the changes from "Unreleased" in the [changelog](CHANGELOG.md) to the
    new version, with its date.

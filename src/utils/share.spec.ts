@@ -43,7 +43,7 @@ jest.mock(
   { virtual: true }
 )
 
-const DIR = '/cache/rn-network-inspector'
+const DIR = '/cache/react-native-traffic-inspector'
 const LARGE = 'a'.repeat(SHARE_AS_FILE_THRESHOLD + 1)
 
 describe('sharing', () => {
