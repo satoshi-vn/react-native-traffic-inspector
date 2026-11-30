@@ -50,13 +50,13 @@ and npm, and install scripts must be allowed.
 With Yarn 1:
 
 ```sh
-yarn add "git+https://github.com/satoshi-vn/react-native-traffic-inspector.git#v1.0.0"
+yarn add "git+https://github.com/satoshi-vn/react-native-traffic-inspector.git#v1.0.1"
 ```
 
 With npm 12, which blocks Git packages unless you allow them:
 
 ```sh
-npm install --allow-git=all "git+https://github.com/satoshi-vn/react-native-traffic-inspector.git#v1.0.0"
+npm install --allow-git=all "git+https://github.com/satoshi-vn/react-native-traffic-inspector.git#v1.0.1"
 ```
 
 Use the full `git+https://` address. With the `github:` shorthand, Yarn 1 skips

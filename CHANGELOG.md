@@ -4,6 +4,13 @@ Notable changes to this project are listed here.
 
 ## Unreleased
 
+## 1.0.1 - 2026-11-30
+
+### Fixed
+
+- Android: the Share button and the end of the list are no longer hidden behind
+  the navigation bar
+
 ## 1.0.0 - 2026-11-30
 
 The first release, available from the `v1.0.0` Git tag. It is not on npm yet.

@@ -1,12 +1,16 @@
 import React, { useCallback, useEffect, useState } from 'react'
 import {
   BackHandler,
+  Dimensions,
+  LayoutChangeEvent,
   Platform,
   SafeAreaView,
   StatusBar,
   StyleSheet,
   View,
 } from 'react-native'
+
+import { getAndroidBottomInset } from '../utils/bottom-inset'
 
 import { CallDetailsScreen } from './screens/call-details-screen'
 import { CallsListScreen } from './screens/calls-list-screen'
@@ -25,7 +29,21 @@ type Route =
 export const NetworkInspectorView = ({ onClose }: { onClose: () => void }) => {
   const theme = useInspectorTheme()
   const [stack, setStack] = useState<Route[]>([{ name: 'calls' }])
+  const [bottomInset, setBottomInset] = useState(0)
   const route = stack[stack.length - 1]
+
+  // iOS is covered by `SafeAreaView`, which does nothing on Android.
+  const onLayout = useCallback((event: LayoutChangeEvent) => {
+    if (Platform.OS === 'android') {
+      setBottomInset(
+        getAndroidBottomInset({
+          viewHeight: event.nativeEvent.layout.height,
+          screenHeight: Dimensions.get('screen').height,
+          statusBarHeight: StatusBar.currentHeight,
+        })
+      )
+    }
+  }, [])
 
   const push = useCallback((next: Route) => {
     setStack((current) => [...current, next])
@@ -57,7 +75,10 @@ export const NetworkInspectorView = ({ onClose }: { onClose: () => void }) => {
   }, [stack.length, pop, onClose])
 
   return (
-    <View style={[styles.root, { backgroundColor: theme.appBar }]}>
+    <View
+      onLayout={onLayout}
+      style={[styles.root, { backgroundColor: theme.appBar }]}
+    >
       {/*
        * iOS only. On Android the first `StatusBar` to mount always calls
        * `setTranslucent`, whatever its props. That replaces the window's insets
@@ -69,7 +90,11 @@ export const NetworkInspectorView = ({ onClose }: { onClose: () => void }) => {
       {/* Paints the top inset in the app bar colour, the way Material does. */}
       <SafeAreaView style={{ backgroundColor: theme.appBar }} />
       <SafeAreaView
-        style={[styles.safeArea, { backgroundColor: theme.background }]}
+        style={[
+          styles.safeArea,
+          { backgroundColor: theme.background },
+          bottomInset > 0 ? { paddingBottom: bottomInset } : null,
+        ]}
       >
         {route.name === 'calls' ? (
           <CallsListScreen
