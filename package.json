@@ -1,6 +1,6 @@
 {
   "name": "react-native-traffic-inspector",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "In-app HTTP inspector for React Native",
   "keywords": [
     "react-native",

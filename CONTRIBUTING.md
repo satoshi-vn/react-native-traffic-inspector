@@ -78,8 +78,7 @@ authentication turned on:
 
 1. Move the changes from "Unreleased" in the [changelog](CHANGELOG.md) to the
    new version, with its date.
-2. Set the new version with `npm version <version> --no-git-tag-version`. Skip
-   this for the first release, 1.0.0.
+2. Set the new version with `npm version <version> --no-git-tag-version`.
 3. Run `npm ci`, then check the files that will be published with
    `npm pack --dry-run`.
 4. Commit and push the changes.

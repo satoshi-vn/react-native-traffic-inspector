@@ -4,6 +4,14 @@ Notable changes to this project are listed here.
 
 ## Unreleased
 
+## 1.0.2 - 2026-12-01
+
+The first version on npm. The code is the same as in 1.0.1.
+
+### Changed
+
+- Install instructions, badges and screenshot links for npm
+
 ## 1.0.1 - 2026-11-30
 
 ### Fixed
@@ -13,7 +21,7 @@ Notable changes to this project are listed here.
 
 ## 1.0.0 - 2026-11-30
 
-The first release, available from the `v1.0.0` Git tag. It is not on npm yet.
+The first release, available from the `v1.0.0` Git tag only.
 
 ### Added
 

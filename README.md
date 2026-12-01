@@ -1,6 +1,7 @@
 # react-native-traffic-inspector [![GitHub stars](https://img.shields.io/github/stars/satoshi-vn/react-native-traffic-inspector?label=Star%20Project&style=social)](https://github.com/satoshi-vn/react-native-traffic-inspector/stargazers)
 
-[![Version](https://img.shields.io/github/v/tag/satoshi-vn/react-native-traffic-inspector?label=version)](https://github.com/satoshi-vn/react-native-traffic-inspector/tags)
+[![npm](https://img.shields.io/npm/v/react-native-traffic-inspector)](https://www.npmjs.com/package/react-native-traffic-inspector)
+[![npm downloads](https://img.shields.io/npm/dm/react-native-traffic-inspector)](https://www.npmjs.com/package/react-native-traffic-inspector)
 [![Platforms](https://img.shields.io/badge/platforms-iOS%20%7C%20Android-blue)](#screenshots)
 [![License](https://img.shields.io/badge/license-MIT%20AND%20Apache--2.0-blue)](#license)
 
@@ -32,23 +33,23 @@ It runs only in development builds by default, and you can turn it on in
 ### iOS
 
 <p float="left" align="center">
-  <img src=".github/images/ios-list.png" alt="List of calls, light theme" width="240" />
-  <img src=".github/images/ios-details.png" alt="Response details, light theme" width="240" />
+  <img src="https://raw.githubusercontent.com/satoshi-vn/react-native-traffic-inspector/HEAD/.github/images/ios-list.png" alt="List of calls, light theme" width="240" />
+  <img src="https://raw.githubusercontent.com/satoshi-vn/react-native-traffic-inspector/HEAD/.github/images/ios-details.png" alt="Response details, light theme" width="240" />
 </p>
 <p float="left" align="center">
-  <img src=".github/images/ios-list-dark.png" alt="List of calls, dark theme" width="240" />
-  <img src=".github/images/ios-details-dark.png" alt="Response details, dark theme" width="240" />
+  <img src="https://raw.githubusercontent.com/satoshi-vn/react-native-traffic-inspector/HEAD/.github/images/ios-list-dark.png" alt="List of calls, dark theme" width="240" />
+  <img src="https://raw.githubusercontent.com/satoshi-vn/react-native-traffic-inspector/HEAD/.github/images/ios-details-dark.png" alt="Response details, dark theme" width="240" />
 </p>
 
 ### Android
 
 <p float="left" align="center">
-  <img src=".github/images/android-list.png" alt="List of calls on Android, light theme" width="240" />
-  <img src=".github/images/android-details.png" alt="Response details on Android, light theme" width="240" />
+  <img src="https://raw.githubusercontent.com/satoshi-vn/react-native-traffic-inspector/HEAD/.github/images/android-list.png" alt="List of calls on Android, light theme" width="240" />
+  <img src="https://raw.githubusercontent.com/satoshi-vn/react-native-traffic-inspector/HEAD/.github/images/android-details.png" alt="Response details on Android, light theme" width="240" />
 </p>
 <p float="left" align="center">
-  <img src=".github/images/android-list-dark.png" alt="List of calls on Android, dark theme" width="240" />
-  <img src=".github/images/android-details-dark.png" alt="Response details on Android, dark theme" width="240" />
+  <img src="https://raw.githubusercontent.com/satoshi-vn/react-native-traffic-inspector/HEAD/.github/images/android-list-dark.png" alt="List of calls on Android, dark theme" width="240" />
+  <img src="https://raw.githubusercontent.com/satoshi-vn/react-native-traffic-inspector/HEAD/.github/images/android-details-dark.png" alt="Response details on Android, dark theme" width="240" />
 </p>
 
 The screenshots use made-up data. Status colours: 2xx green, 3xx orange, 4xx,
@@ -58,24 +59,15 @@ The screenshots use made-up data. Status colours: 2xx green, 3xx orange, 4xx,
 
 ### Install
 
-The package is **not on npm yet**. Install it from its Git tag instead. The
-package builds itself during the install, so your machine needs access to GitHub
-and npm, and install scripts must be allowed.
-
-With Yarn 1:
-
 ```sh
-yarn add "git+https://github.com/satoshi-vn/react-native-traffic-inspector.git#v1.0.1"
+yarn add react-native-traffic-inspector
 ```
 
-With npm 12, which blocks Git packages unless you allow them:
+or
 
 ```sh
-npm install --allow-git=all "git+https://github.com/satoshi-vn/react-native-traffic-inspector.git#v1.0.1"
+npm install react-native-traffic-inspector
 ```
-
-Use the full `git+https://` address. With the `github:` shorthand, Yarn 1 skips
-the build and the package does not work.
 
 You also need `react-native-svg`. If it is new to your app, install its pods and
 rebuild the app. The inspector has no native code of its own.
